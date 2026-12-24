@@ -31,6 +31,10 @@ I joined the Department of Computer Science and Engineering at DUET as a Lecture
 - Computer Algorithm
 - C Programming
 - Web Programming
+- Software Engineering
+- Database Systems
+- Computer Networks
+- Computer Architecture
 - Machine Learning
 - Pattern Recognition
 
@@ -98,6 +102,7 @@ I enjoy teaching courses in the following areas:
 - Operating Systems
 - Database Systems
 - Computer Networks
+- Computer Architecture
 - Software Engineering
 - Quantum Computing
 
