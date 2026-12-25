@@ -15,7 +15,7 @@ My publications span **Machine Learning for Healthcare**, **Satellite-Based QKD*
 ## Machine Learning for Healthcare
 
 1. **Md Zakir Hossain**, S. Sahoo, and B. Wang.  
-   **"Explainable AI for Predicting Depression Treatment Outcomes Using Longitudinal Mood and Anxiety Time-SeriesData."**  
+   **"Explainable AI for Predicting Depression Treatment Outcomes Using Longitudinal Mood and Anxiety Time-Series Data."**  
    *Manuscript in preparation for ACM Trans. Comput. Healthcare, 2027.*
 
 2. **Md Zakir Hossain**, S. Sahoo, C. Shende, P. Patel, R. Morillo, Z. Pan, X. Wang, J. Bi, et al.  
@@ -39,26 +39,26 @@ My publications span **Machine Learning for Healthcare**, **Satellite-Based QKD*
 ## Satellite-Based QKD
 
 1. **Md Zakir Hossain**, N. K. Panigrahy, W. O. Krawec, D. Towsley, and B. Wang.  
-   **"Fair and Resource-efficient Routing and Scheduling for Satellite-based Quantum Key Distribution Networks with Inter-Satellite Links."**  
-   * Manuscript in preparation, 2027.*
+   **"Fair and Resource-efficient Routing and Scheduling for Satellite-based Quantum Key Distribution Networks with Inter-Satellite Links."**
+   *Manuscript in preparation, 2027.*
 
-2. **Md Zakir Hossain**, N. K. Panigrahy, W. O. Krawec, D. Towsley, and B. Wang.  
+3. **Md Zakir Hossain**, N. K. Panigrahy, W. O. Krawec, D. Towsley, and B. Wang.  
    **"Opportunistic Scheduling for Single-downlink Satellite-based Quantum Key Distribution."**  
    *minor revision at IEEE Journal on Selected Areas in Communications (JSAC), 2027*
 
-3. M. J. Bae, N. K. Panigrahy, P. Dhara, **Md Zakir Hossain**, W. O. Krawec, A. Russell, D. Towsley, and B. Wang.  
+4. M. J. Bae, N. K. Panigrahy, P. Dhara, **Md Zakir Hossain**, W. O. Krawec, A. Russell, D. Towsley, and B. Wang.  
    **"Blockwise Post-processing in Satellite-based Quantum Key Distribution."**  
    *IEEE Network, 2025*.
 
-4. S. Oslovich, **Md Zakir Hossain**, T. Thomas, B. Wang, W. O. Krawec, and K. Goodenough.  
+5. S. Oslovich, **Md Zakir Hossain**, T. Thomas, B. Wang, W. O. Krawec, and K. Goodenough.  
    **"Efficient Quantum Conference Key Agreement over Quantum Networks."**  
    *IEEE Quantum Communications and Networking Conference (QCNC), 2025.*
 
-5. O. Amer, W. O. Krawec, **Md Zakir Hossain**, V. U. Manfredi, and B. Wang.  
+6. O. Amer, W. O. Krawec, **Md Zakir Hossain**, V. U. Manfredi, and B. Wang.  
    **"Dynamic Routing and Post-processing Strategies for Hybrid Quantum Key Distribution Networks."**  
    *IEEE International Conference on Distributed Computing Systems (ICDCS), 2024.*
 
-6. R. Maule, N. K. Panigrahy, N. L. Anipeddi, P. Dhara, D. Kilbane, **Md Zakir Hossain**, W. O. Krawec, D. Towsley, and B. Wang.  
+7. R. Maule, N. K. Panigrahy, N. L. Anipeddi, P. Dhara, D. Kilbane, **Md Zakir Hossain**, W. O. Krawec, D. Towsley, and B. Wang.  
    **"Fair and Efficient Scheduling Strategies for Satellite Assisted Quantum Key Distribution Systems."**  
    *IEEE International Conference on Quantum Computing and Engineering (QCE), 2024.*
 
