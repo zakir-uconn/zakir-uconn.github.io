@@ -15,52 +15,52 @@ My publications span **Machine Learning for Healthcare**, **Satellite-Based QKD*
 ## Machine Learning for Healthcare
 
 1. **Md Zakir Hossain**, S. Sahoo, and B. Wang.  
-   **"Sequential Mood and Anxiety Modeling with Contrastive Learning for Depression Treatment Outcome Prediction"**  
-   *Work in Progress.*
+   **"Explainable AI for Predicting Depression Treatment Outcomes Using Longitudinal Mood and Anxiety Time-SeriesData."**  
+   *Manuscript in preparation for ACM Trans. Comput. Healthcare, 2027.*
 
 2. **Md Zakir Hossain**, S. Sahoo, C. Shende, P. Patel, R. Morillo, Z. Pan, X. Wang, J. Bi, et al.  
    **"Predicting Depression Treatment Outcome Using Daily Step Count Sensory Data."**  
-   *ACM Transactions on Computing for Healthcare*, 2025.
+   *ACM Trans. Comput. Healthcare, 8, 1, Article 7, January 2027.*
 
 3. S. Sahoo, **Md Zakir Hossain**, C. Shende, P. Patel, Y. Niu, R. Morillo, X. Wang, et al.  
    **"Cross-platform Prediction of Depression Treatment Outcome Using Location Sensory Data on Smartphones."**  
-   *ACM Transactions on Intelligent Systems and Technology*, 2025.
+   *ACM Transactions on Intelligent Systems and Technology, 17, 6, Article 160, December 2026.*
 
 4. S. Sahoo, **Md Zakir Hossain**, C. Shende, P. Patel, X. Wang, J. Bi, J. Kamath, et al.  
    **"Smartphone Data Gathered Early in Depression Treatment Predicts Treatment Outcome."**  
-   *ACM/IEEE Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)*, 2025.
+   *ACM/IEEE Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE), 2025.*
 
 5. S. Sahoo, C. Shende, **Md Zakir Hossain**, P. Patel, X. Wang, M. I. Mahmud, J. Bi, J. Kamath, et al.  
    **"Using Mobile Daily Mood and Anxiety Self-ratings to Predict Depression Symptom Improvement."**  
-   *IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)*, 2024.
+   *IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE), 2024.*
 
 ---
 
 ## Satellite-Based QKD
 
 1. **Md Zakir Hossain**, N. K. Panigrahy, W. O. Krawec, D. Towsley, and B. Wang.  
-   **"Resource-Aware Routing for Satellite-Based Quantum Key Distribution with Inter-Satellite Links"**  
-   *Work in Progress.*
+   **"Fair and Resource-efficient Routing and Scheduling for Satellite-based Quantum Key Distribution Networks with Inter-Satellite Links."**  
+   * Manuscript in preparation, 2027.*
 
 2. **Md Zakir Hossain**, N. K. Panigrahy, W. O. Krawec, D. Towsley, and B. Wang.  
    **"Opportunistic Scheduling for Single-downlink Satellite-based Quantum Key Distribution."**  
-   *major revision at IEEE Journal on Selected Areas in Communications (JSAC).*
+   *minor revision at IEEE Journal on Selected Areas in Communications (JSAC), 2027*
 
 3. M. J. Bae, N. K. Panigrahy, P. Dhara, **Md Zakir Hossain**, W. O. Krawec, A. Russell, D. Towsley, and B. Wang.  
    **"Blockwise Post-processing in Satellite-based Quantum Key Distribution."**  
-   *IEEE Network*, 2025.
+   *IEEE Network, 2025*.
 
 4. S. Oslovich, **Md Zakir Hossain**, T. Thomas, B. Wang, W. O. Krawec, and K. Goodenough.  
    **"Efficient Quantum Conference Key Agreement over Quantum Networks."**  
-   *IEEE Quantum Communications and Networking Conference (QCNC)*, 2025.
+   *IEEE Quantum Communications and Networking Conference (QCNC), 2025.*
 
 5. O. Amer, W. O. Krawec, **Md Zakir Hossain**, V. U. Manfredi, and B. Wang.  
    **"Dynamic Routing and Post-processing Strategies for Hybrid Quantum Key Distribution Networks."**  
-   *IEEE International Conference on Distributed Computing Systems (ICDCS)*, 2024.
+   *IEEE International Conference on Distributed Computing Systems (ICDCS), 2024.*
 
 6. R. Maule, N. K. Panigrahy, N. L. Anipeddi, P. Dhara, D. Kilbane, **Md Zakir Hossain**, W. O. Krawec, D. Towsley, and B. Wang.  
    **"Fair and Efficient Scheduling Strategies for Satellite Assisted Quantum Key Distribution Systems."**  
-   *IEEE International Conference on Quantum Computing and Engineering (QCE)*, 2024.
+   *IEEE International Conference on Quantum Computing and Engineering (QCE), 2024.*
 
 ---
 
