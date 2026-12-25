@@ -40,6 +40,7 @@ My publications span **Machine Learning for Healthcare**, **Satellite-Based QKD*
 
 1. **Md Zakir Hossain**, N. K. Panigrahy, W. O. Krawec, D. Towsley, and B. Wang.  
    **"Fair and Resource-efficient Routing and Scheduling for Satellite-based Quantum Key Distribution Networks with Inter-Satellite Links."**
+
    *Manuscript in preparation, 2027.*
 
 3. **Md Zakir Hossain**, N. K. Panigrahy, W. O. Krawec, D. Towsley, and B. Wang.  
